@@ -126,22 +126,121 @@ Post Requisites | User confirms information
 Operation | confirm()
 --|--
 Cross References | Use Case: Logging Out
-Prerequisites | - User is logged in</br>- Logging out is underway
-Post Requisites | 
+Prerequisites | User is logged in<br>Logging out is underway
+Post Requisites | User is logged out
 
 </div></b><!--EndFragment-->
 </body>
 </html>
 
+
+# Deleting Account
+
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Operation | ()
+Operation | deleteAcct()
 --|--
-Cross References | 
+Cross References | Use Case: Deleting Account
+Prerequisites | User is logged in
+Post Requisites | User is prompted for login information
+
+</div></b><!--EndFragment-->
+</body>
+
+
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | requestLogIn()
+--|--
+Cross References | Use Case: Deleting Account
+Prerequisites | User is logged in<br>Deleting account is underway
+Post Requisites | User is prompted for login information
+
+</div></b><!--EndFragment-->
+</body>
+
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | logIn(usrnme: String, psswd: String)()
+--|--
+Cross References | Use Case: Deleting Account
+Prerequisites | User is logged in<br>Deleting account is underway
+Post Requisites | User confirms information
+
+</div></b><!--EndFragment-->
+</body>
+
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | confirm()
+--|--
+Cross References | Use Case: Deleting Account
+Prerequisites | User is logged in<br>Deleting account is underway
+Post Requisites | Account is removed from database<br>User is no longer logged in
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+
+# Submit a Bug Report
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | reportBug(desc: String)
+--|--
+Cross References | Use Case: Submit a Bug Report
 Prerequisites | 
-Post Requisites | 
+Post Requisites | Report is logged to the System<br>Report is sent to System Administrators
+
+</div></b><!--EndFragment-->
+</body>
+
+
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | confirm()
+--|--
+Cross References | Use Case: Submit a Bug Report
+Prerequisites | A bug was reported
+Post Requisites | A confirmation message is returned
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+# Selects a Calendar Event
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | selectEvent(event: Event)
+--|--
+Cross References | Use Case: Selects a Calendar Event
+Prerequisites | Interactive event calendar is open
+Post Requisites | Event selection is sent to system
+
+</div></b><!--EndFragment-->
+</body>
+
+
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | eventDesc()
+--|--
+Cross References | Use Case: Selects a Calendar Event
+Prerequisites | Interactive event calendar is open<br>User selects event
+Post Requisites | Description page for event is opened
 
 </div></b><!--EndFragment-->
 </body>
