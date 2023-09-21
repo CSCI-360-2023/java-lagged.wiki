@@ -98,13 +98,72 @@ Post Requisites | Login access is either granted or denied to the user
 
 # Creating an Account
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | createAccount()
+--|--
+Cross References | Use Case: Creating an Account
+Prerequisites | An account can be created and stored in database
+Post Requisites | The transaction is completed and recorded
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+
 # Search for a Play
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | searchPlay()
+--|--
+Cross References | Use Case: Search for a Play
+Prerequisites | The user has navigated to the search bar and entered some criteria to search by
+Post Requisites | Plays that match the criteria are displayed to the user
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
 
 # Sorting Plays
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | sortPlay()
+--|--
+Cross References | Use Case: Sorting Plays
+Prerequisites | There exists some plays in the Database that can be sorted
+Post Requisites | The sorted plays are displayed to the user
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+
 # Selecting Seats
 
-#Logging Out
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | chooseSeats()
+--|--
+Cross References | Use Case: Selecting Seats
+Prerequisites | The user has selected a play that they wish to purchase a ticket for
+Post Requisites | A ticket for an available seat or seats that the user has selected is generated and the user is taken to checkouts
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+# Logging Out
 
 <html>
 <body>
