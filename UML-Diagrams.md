@@ -5,7 +5,7 @@
 ![LogInUML drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/d628f703-6059-4552-94dd-fe617af0b1f8)
 
 ## Creating an Account
-![Create Account small 2](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/918202ab-80af-4453-821e-c22d8ce15b20)
+![Create Account small](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/fdc92c15-3803-4770-870b-0f908ff294bc)
 
 
 ## Search for a Play
