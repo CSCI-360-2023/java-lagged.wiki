@@ -1,9 +1,9 @@
 A Malicious Actor has obtained a user’s password and is attempting to gain access to their account and steal sensitive information.
 
-##SSD
+## SSD
 ![Abuse Use Case - Stolen Login drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/37f0f624-4cc6-45fb-b2a1-364a617de4ea)
 
-##Operation Contracts
+## Operation Contracts
 <html>
 <body>
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1c831212-7fff-bd72-2845-00c92cc7eb0e"><div dir="ltr" style="margin-left:0pt;" align="center">
@@ -32,8 +32,8 @@ Postcondition | 2FA is verified as valid or invalid
 </body>
 </html>
 
-##Domain Model
+## Domain Model
 ![Abuse Use Case Domain Model- Stolen Login drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/58e40b5e-0033-47dc-98ee-0f09cea73176)
 
-##UML Diagram
+## UML Diagram
 ![Abuse Use Case UML Diagram- Stolen Login drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/e3f908d7-66da-4695-a729-eac222fa43d2)
