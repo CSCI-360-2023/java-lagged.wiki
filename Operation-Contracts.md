@@ -50,6 +50,18 @@ Post Requisites | Payment is either confirmed or denied by the user
 
 </div></b><!--EndFragment-->
 </body>
+
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | printReceipt()
+--|--
+Cross References | Use Case: Purchasing a Ticket
+Prerequisites | purchase has been completed
+Post Requisites | A receipt is printed out and/or sent to the user
+
+</div></b><!--EndFragment-->
+</body>
 </html>
 
 
