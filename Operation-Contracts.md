@@ -316,3 +316,31 @@ Post Requisites | Description page for event is opened
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+# Receipt
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | Receipt(purchaseDate: String, totalCost: int, buyerName: String, event: Event, ticketsPurchased: String[])
+--|--
+Cross References | Receipt class, Event class
+Prerequisites | The user has purchased ticket(s) for an event<br> The user has confirmed their purchase
+Post Requisites | A receipt for the purchase is created<br>printReceipt() is called
+
+</div></b><!--EndFragment-->
+</body>
+
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3fdc280c-7fff-7038-3186-45e5c70dd29d"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Operation | printReceipt()
+--|--
+Cross References | Receipt class
+Prerequisites | The user has purchased ticket(s)<br>The user confirmed their purchase<br> A Receipt was made
+Post Requisites | A receipt for the purchase is shown on the screen
+
+</div></b><!--EndFragment-->
+</body>
+</html>
