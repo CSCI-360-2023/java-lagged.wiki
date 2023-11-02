@@ -58,7 +58,7 @@ Operation | printReceipt()
 --|--
 Cross References | Use Case: Purchasing a Ticket
 Prerequisites | purchase has been completed
-Post Requisites | A receipt is printed out and/or sent to the user
+Post Requisites | A message is printed out to the console, giving the purchase date, buyer name, total cost, event name, and the names of the purchased tickets.
 
 </div></b><!--EndFragment-->
 </body>
