@@ -96,3 +96,8 @@ Postcondition | 2FA is verified as valid or invalid
 
 ## UML Diagram
 ![Abuse Use Case UML Diagram- Stolen Login drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/e3f908d7-66da-4695-a729-eac222fa43d2)
+
+# Security Paper
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/8ef26fa9-b36c-4c85-9601-811f325a84cb)
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/0e6ad382-17a1-4a00-a4b6-929ea9730bed)
+
