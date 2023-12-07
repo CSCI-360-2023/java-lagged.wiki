@@ -1,15 +1,19 @@
-Purchasing a Ticket
+# Purchasing a Ticket
 
 ![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/f792a712-df70-4306-b177-2350242749b3)
 
-Log In
+# Log In
+
 ![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/d7c218ad-127b-4123-b3e9-7cb09a67a7b7)
 
-Creating an Account
+# Creating an Account
+
 ![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/6ef9662e-a96c-449e-877a-73b7f9c75ca6)
 
-Search for a Play
+# Search for a Play
+
 ![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/68c332d6-21b8-42f2-b633-83d2cc5658a6)
 
-Logging Out
+# Logging Out
+
 ![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/181025b4-fc03-4768-9b1c-d9a24d473a08)
