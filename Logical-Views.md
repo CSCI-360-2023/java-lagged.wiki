@@ -1,4 +1,4 @@
-#Organization of software
+# Organization of software
 Our project is made up of 2 main parts. The first part is a back end power by spring boot in the java language. This backend communicates with our firebase server that holds all user information. On the front end is java run through Gradle to create the UI.
 
 Class Diagram
