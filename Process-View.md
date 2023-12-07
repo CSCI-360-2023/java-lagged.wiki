@@ -1,3 +1,3 @@
-#UI State Machine model
+# UI State Machine Model
 
-![](https://github.com/CSCI-360-2023/java-lagged/blob/main/TP%20D9/Navigation%20Model.jpg?raw=true)
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143137403/571ee581-7a5c-4ea5-85e2-31fe19f0f401)
