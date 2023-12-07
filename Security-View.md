@@ -1,6 +1,6 @@
-# Brute Force
+# Brute Force Attack
 
-A Malicious Actor uses brute force algorithms or online password dictionaries in an attempt to forcefully guess a user’s password.
+In this scenario, we’re creating a way to prevent a malicious actor from using brute force algorithms or online password dictionaries to forcefully guess a user’s password. This is done by adding a verification system to the login operation, as well as setting a limit to how many times logging in may be attempted.
 
 ## SSD
 
@@ -57,7 +57,8 @@ Postcondition | An email is sent to the user informing them that their account h
 ![Abuse Use Case UML Diagram- Brute Force Attack drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/2b35c88d-f020-41bd-8927-bb442db1ff21)
 
 # Stolen Log in information
-A Malicious Actor has obtained a user’s password and is attempting to gain access to their account and steal sensitive information.
+
+In this scenario, there is a malicious actor that has obtained a user’s password and is attempting to gain access to their account to steal sensitive information. For this, we’ve implemented a 2-factor authentication verification.
 
 ## SSD
 ![Abuse Use Case - Stolen Login drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/37f0f624-4cc6-45fb-b2a1-364a617de4ea)
