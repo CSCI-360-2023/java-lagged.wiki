@@ -1,24 +1,25 @@
 # Organization of software
 
-Our project is made up of 2 main parts. The first part is a back end power by spring boot in the java language. This backend communicates with our firebase server that holds all user information. On the front end is java run through Gradle to create the UI.
+Our project is made up of two main parts. The first part is the back-end powered by spring boot in the java language. This back-end communicates with our firebase server that holds all user information. The second part is the front-end, which is written in java and run through Gradle to create the UI.
 
-# Purchasing a Ticket
-
-![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/f792a712-df70-4306-b177-2350242749b3)
-
-# Log In
-
-![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/d7c218ad-127b-4123-b3e9-7cb09a67a7b7)
 
 # Creating an Account
 
-![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/6ef9662e-a96c-449e-877a-73b7f9c75ca6)
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143137403/611e16ca-6e94-4bae-810d-766b47fd4e3a)
+
+# Login
+
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143137403/bf9c2ea2-056e-44fd-8198-b63528b5dd25)
 
 # Search for a Play
 
-![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/68c332d6-21b8-42f2-b633-83d2cc5658a6)
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143137403/0222faca-06f6-4588-ae93-ff571ede05bd)
 
-# Logging Out
+# Purchase a Ticket
 
-![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/181025b4-fc03-4768-9b1c-d9a24d473a08)
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143137403/cdceac10-9424-45ba-b522-b5547a54a616)
+
+# Log Out
+
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143137403/1f663f5a-4f63-4911-b441-922c0a28da78)
 
