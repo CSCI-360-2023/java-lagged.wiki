@@ -56,7 +56,7 @@ Postcondition | An email is sent to the user informing them that their account h
 ## UML Diagram
 ![Abuse Use Case UML Diagram- Brute Force Attack drawio](https://github.com/CSCI-360-2023/java-lagged/assets/143139448/2b35c88d-f020-41bd-8927-bb442db1ff21)
 
-# Stolen Loggin
+# Stolen Log in information
 A Malicious Actor has obtained a user’s password and is attempting to gain access to their account and steal sensitive information.
 
 ## SSD
