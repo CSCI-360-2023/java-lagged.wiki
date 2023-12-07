@@ -1,1 +1,1 @@
-SAMPLE TEXT
+![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/f792a712-df70-4306-b177-2350242749b3)
