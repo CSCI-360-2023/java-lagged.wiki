@@ -22,6 +22,3 @@ Our project is made up of 2 main parts. The first part is a back end power by sp
 
 ![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/181025b4-fc03-4768-9b1c-d9a24d473a08)
 
-# Class diagram
-![image](https://github.com/CSCI-360-2023/java-lagged/assets/143139418/9624033e-40a0-47a2-8e77-9a7b3ca5868f)
-
