@@ -1,5 +1,16 @@
 The goal of this project is to create a java app secure ticketing system for the College of Charleston that can interact with a database and allow users to search for events and purchase tickets for those events if available. Additionally, the project will contain a mock process payment and a display message of payment success as well as updating the ticket inventory after a transaction. The project will allow users to securely login to their own profiles using a unique username and a password that must be 15 characters and include a lowercase letter, upper case letter, number, and special character. If possible to implement, the project will also add purchased tickets, event date/time and info to the user's Google Calendar and allow users to choose their seats in a seated event.
 
+Questions: 
+1.How many events would this program be expected to track?
+
+2.Should user profiles contain any other information, such as age?
+
+3.Can we assume that only CofC students and/or faculty will be using this application?
+
+4.We could implement a sorting filter to user queries to help them find events faster (i.e. 5.sort by time/location of event)
+
+6.Should we allow one user to purchase more than one ticket?
+
 Intro
  We will specify all additional requirements for our ticketing system in this document
 
